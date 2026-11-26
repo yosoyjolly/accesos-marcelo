@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Accesos de Marcelo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sereno, limpio, letra grande para alguien mayor
+   IDEA: una agenda de accesos impresa en papel blanco
+   PICTURE: tarjetas blancas idénticas; el único color es la insignia de cada una
+   COLOUR and TYPE: todo blanco, gris tinta, un color sobrio por grupo solo en la insignia; Atkinson Hyperlegible
+   LAYOUT: dos tarjetas iguales por fila, mucho aire; una por fila en celular */
+:root,:root[data-theme]{color-scheme:light}
+:root{--ink:#1d2433;--mute:#6b7280;--line:#e6e8ec;--soft:#f7f8fa}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:20px/1.5 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,5vw,56px) max(5vw,16px)}
+.wrap{max-width:980px;margin:0 auto}
+header{background:#fff;padding-bottom:0}
+h1{font-size:clamp(36px,6vw,50px);line-height:1.05;margin:0 0 18px;letter-spacing:-.01em}
+header p{margin:0;font-size:19px;color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:16px 20px;max-width:720px}
+header p b{color:#1d4ed8}
+section{margin-bottom:40px}
+h2{font-size:15px;font-weight:700;color:var(--mute);margin:0 0 12px;text-transform:none;letter-spacing:.02em}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 1px 2px rgba(16,24,40,.04),0 4px 16px rgba(16,24,40,.05);overflow:hidden;transition:box-shadow .2s,border-color .2s}
+.card:hover{border-color:var(--c);box-shadow:0 2px 4px rgba(16,24,40,.05),0 10px 28px rgba(16,24,40,.08)}
+.link{display:grid;grid-template-columns:56px minmax(0,1fr);gap:18px;align-items:center;text-decoration:none;color:var(--ink);padding:22px 24px;height:140px}
+.link:focus-visible,summary:focus-visible{outline:3px solid var(--c);outline-offset:-3px;border-radius:20px}
+.badge{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--c);color:#fff;font-weight:700;font-size:16px;letter-spacing:.02em}
+.link b{display:block;font-size:23px;line-height:1.15}
+.link span{display:block;color:var(--mute);font-size:17px;margin-top:4px;line-height:1.35}
+.link em{display:inline-block;font-style:normal;font-size:15px;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin-top:8px}
+details{border-top:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;font-size:17px;padding:12px 24px;color:var(--ink);list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:50px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";width:10px;height:10px;border-right:2.5px solid var(--mute);border-bottom:2.5px solid var(--mute);transform:rotate(45deg);margin:-4px 4px 0 0;transition:transform .2s}
+details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
+ol{margin:0;padding:6px 24px 16px 50px;font-size:18px}
+li{margin-bottom:9px;padding-left:4px}
+li::marker{font-weight:700;color:var(--c)}
+.sub{font-weight:700;margin:10px 24px 0;font-size:17px;color:var(--ink)}
+.note{margin:0 24px 20px;padding:12px 16px;background:var(--soft);border-radius:12px;font-size:16px;color:var(--mute)}
+kbd{font:inherit;font-size:.9em;font-weight:700;border:1px solid var(--line);border-bottom-width:3px;border-radius:6px;padding:0 6px;white-space:nowrap;background:#fff}
+.g-google{--c:#3b6fd8}.g-nacion{--c:#1f8a9b}.g-prov{--c:#5a63c9}.g-col{--c:#c2694a}.g-fac{--c:#9161ad}.g-bank{--c:#c08a1e}.g-salud{--c:#c24d6e}
+@media(prefers-reduced-motion:reduce){.card,summary::after{transition:none}}
+@media(max-width:720px){.grid{grid-template-columns:minmax(0,1fr)}.link{height:auto;min-height:116px}body{font-size:19px}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+ <h1>Accesos de Marcelo</h1>
+ <p>Para que Santiago o Josefina se conecten a tu computadora, abrí <b>RustDesk</b> y pasanos tu <b>ID</b> y la <b>contraseña temporal</b>.</p>
+</div></header>
+
+<main class="band"><div class="wrap">
+
+<section class="g-google">
+ <h2>Google</h2>
+ <div class="grid">
+  <div class="card">
+   <a class="link" href="https://www.google.com" target="_blank" rel="noopener"><div class="badge">G</div><div><b>Google</b><span>Buscar cualquier cosa en internet.</span><em>No hace falta entrar</em></div></a>
+   <details><summary>Cómo se usa</summary><ol>
+    <li>Tocá la tarjeta <b>Google</b>.</li>
+    <li>Escribí lo que buscás en la barra del medio. Por ejemplo: <b>teléfono Colegio de Abogados de San Isidro</b>.</li>
+    <li>Apretá <kbd>Enter</kbd>.</li>
+    <li>Tocá el resultado que te sirva. Para volver, usá la flecha <b>←</b> de arriba a la izquierda.</li>
+   </ol></details>
+  </div>
+  <div class="card">
+   <a class="link" href="https://gemini.google.com" target="_blank" rel="noopener"><div class="badge">IA</div><div><b>Gemini</b><span>Hacerle preguntas a la inteligencia artificial.</span><em>Con tu Gmail</em></div></a>
+   <details><summary>Cómo se usa</summary><ol>
+    <li>Tocá la tarjeta <b>Gemini</b>. Si te pide entrar, poné tu Gmail y su contraseña.</li>
+    <li>Abajo hay un recuadro para escribir.</li>
+    <li>Escribí como si le hablaras a una persona. Por ejemplo: <b>¿cómo paso un Word a PDF?</b></li>
+    <li>Apretá <kbd>Enter</kbd> y esperá la respuesta.</li>
+    <li>Para empezar un tema nuevo, tocá <b>Nuevo chat</b> (arriba a la izquierda).</li>
+   </ol></details>
+  </div>
+ </div>
+</section>
+
+<section class="g-nacion">
+ <h2>Nación</h2>
+ <div class="grid">
+  <div class="card">
+   <a class="link" href="https://portalpjn.pjn.gov.ar" target="_blank" rel="noopener"><div class="badge">PJN</div><div><b>Poder Judicial de la Nación</b><span>Causas, escritos y notificaciones.</span><em>Con CUIT y contraseña</em></div></a>
+   <details><summary>Cómo se usa</summary><ol>
+    <li>Tocá la tarjeta. Poné tu <b>CUIT</b> (sin guiones) y tu <b>contraseña</b>. Acá no se usa el token.</li>
+    <li><b>Ver una causa:</b> buscala en tu lista de expedientes o por número, y abrila.</li>
+    <li><b>Ver notificaciones:</b> entrá a <b>Notificaciones</b>.</li>
+    <li><b>Presentar un escrito:</b> entrá a <b>Escritos</b> → <b>nuevo escrito</b>, buscá el expediente, elegí el tipo y adjuntá el PDF (hasta 5 MB). Tocá <b>Enviar</b> y esperá la confirmación.</li>
+   </ol><p class="note">Los nombres de los botones pueden cambiar un poco. Si algo no coincide, no fuerces.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="g-prov">
+ <h2>Provincia de Buenos Aires</h2>
+ <div class="grid">
+  <div class="card">
+   <a class="link" href="https://mev.scba.gov.ar/loguin.asp" target="_blank" rel="noopener"><div class="badge">MEV</div><div><b>Mesa de Entradas Virtual</b><span>Mirar cómo está una causa.</span><em>Con usuario y clave MEV</em></div></a>
+   <details><summary>Cómo se usa</summary><ol>
+    <li>Tocá la tarjeta. No hace falta el token.</li>
+    <li>Poné tu <b>usuario</b> y <b>clave de la MEV</b> (no es el PIN del token).</li>
+    <li>Elegí el <b>departamento judicial</b> y entrá.</li>
+    <li>Buscá la causa por número o carátula y abrila para ver los movimientos.</li>
+   </ol><p class="note">Es solo para mirar: no sirve para presentar escritos ni cuenta como notificación.</p></details>
+  </div>
+  <div class="card">
+   <a class="link" href="https://notificaciones.scba.gov.ar" target="_blank" rel="noopener"><div class="badge">PyN</div><div><b>Presentaciones y Notificaciones</b><span>Presentar escritos y leer notificaciones.</span><em>Con el token y su PIN</em></div></a>
+   <details><summary>Cómo se usa</summary><ol>
+    <li>Enchufá el <b>token</b> (el pendrive de la firma) en la computadora.</li>
+    <li>Tocá la tarjeta e ingresá con tu certificado. Te pide el <b>PIN</b>.</li>
+    <li><b>Leer notificaciones:</b> entrá a <b>Notificaciones</b>.</li>
+    <li><b>Presentar:</b> buscá la causa, elegí <b>nueva presentación</b>, completá el título y adjuntá el PDF (botón <b>Adjuntar</b> o <b>Examinar</b>, carpeta <b>Descargas</b>).</li>
+    <li><b>Firmá y enviá.</b> Te vuelve a pedir el PIN. Esperá la confirmación.</li>
+   </ol><p class="note">Si no reconoce el token: sacalo, cerrá el navegador, enchufalo en otro USB y empezá de nuevo.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="g-col">
+ <h2>Colegio y jubilación</h2>
+ <div class="grid">
+  <div class="card">
+   <a class="link" href="https://www.casi.com.ar" target="_blank" rel="noopener"><div class="badge">CASI</div><div><b>Colegio de Abogados de San Isidro</b><span>Matrícula, novedades, turnos y trámites.</span><em>Con tu usuario de matriculado</em></div></a>
+   <details><summary>Cómo se usa</summary><ol>
+    <li>Tocá la tarjeta. Las novedades se ven sin entrar.</li>
+    <li>Para trámites personales, buscá el acceso para <b>matriculados</b> y entrá con tu usuario y contraseña.</li>
+    <li>Para sacar un <b>turno</b> (por ejemplo, para el token), buscá la sección de turnos.</li>
+   </ol><p class="note">Si no encontrás algo, es más fácil llamar al Colegio: el teléfono está al pie de la página.</p></details>
+  </div>
+  <div class="card">
+   <a class="link" href="https://www.cajaabogados.org.ar" target="_blank" rel="noopener"><div class="badge">Caja</div><div><b>Caja de Abogados de la Provincia</b><span>Jubilación, recibos y aportes.</span><em>Con tu usuario de afiliado</em></div></a>
+   <details><summary>Cómo se usa</summary><ol>
+    <li>Tocá la tarjeta.</li>
+    <li>Buscá el acceso para <b>afiliados</b> o <b>jubilados</b> y entrá con tu usuario y contraseña.</li>
+    <li>Ahí están tus <b>recibos</b> y tus datos.</li>
+    <li>Para guardar un recibo, abrilo y tocá <b>Descargar</b> o <b>Imprimir</b>.</li>
+   </ol><p class="note">Si no tenés usuario o no te acordás la clave, consultá en la delegación de la Caja del Colegio.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="g-fac">
+ <h2>Facultad (UNGS)</h2>
+ <div class="grid">
+  <div class="card">
+   <a class="link" href="https://sso.ungs.edu.ar/acceso" target="_blank" rel="noopener"><div class="badge">UA</div><div><b>UNGS Activa (Moodle)</b><span>El campus virtual: materias, aulas y materiales.</span><em>Con tu usuario UNGS</em></div></a>
+   <details><summary>Cómo se usa</summary><ol>
+    <li>Tocá la tarjeta. Se abre <b>Ingreso a Campus Virtual – UNGS Activa</b>.</li>
+    <li>Poné tu <b>usuario</b> y <b>contraseña</b> de la UNGS.</li>
+    <li>Adentro vas a ver la lista de tus materias o aulas. Tocá la que necesites.</li>
+    <li>Para bajar un material, tocalo y se guarda en <b>Descargas</b>.</li>
+   </ol><p class="note">Si no podés entrar, en la pantalla de ingreso hay “Preguntas frecuentes”.</p></details>
+  </div>
+  <div class="card">
+   <a class="link" href="https://inscripciones.ungs.edu.ar/" target="_blank" rel="noopener"><div class="badge">SIU</div><div><b>SIU Guaraní</b><span>Inscripciones, notas, actas y calendario.</span><em>Con tu usuario UNGS</em></div></a>
+   <details><summary>Cómo se usa</summary><ol>
+    <li>Tocá la tarjeta y entrá con tu <b>usuario</b> y <b>contraseña</b>.</li>
+    <li>Arriba hay un menú con las secciones. Si tenés más de un perfil, elegí el que corresponda.</li>
+    <li>Elegí lo que necesites: <b>cursadas</b>, <b>exámenes</b>, <b>notas</b> o <b>calendario</b>.</li>
+    <li>Al terminar, tocá tu nombre arriba a la derecha y <b>Cerrar sesión</b>.</li>
+   </ol><p class="note">Si olvidaste la clave, en la pantalla de ingreso suele estar “¿Olvidaste tu contraseña?”.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="g-bank">
+ <h2>Bancos</h2>
+ <div class="grid">
+  <div class="card">
+   <a class="link" href="https://www.bancopatagonia.com.ar" target="_blank" rel="noopener"><div class="badge">PAT</div><div><b>Banco Patagonia</b><span>Online banking: saldos, movimientos y pagos.</span><em>Con DNI y clave eBank</em></div></a>
+   <details><summary>Cómo se usa</summary><ol>
+    <li>Tocá la tarjeta. Se abre la página del banco.</li>
+    <li>Arriba a la derecha tocá el botón para <b>ingresar</b> a <b>Patagonia eBank Personas</b>.</li>
+    <li>Poné tu <b>DNI</b> y tu <b>clave</b>.</li>
+    <li>Al terminar, tocá <b>Salir</b>.</li>
+   </ol><p class="note">El banco nunca te pide la clave por teléfono, mail ni WhatsApp. Si alguien te la pide, cortá.</p></details>
+  </div>
+  <div class="card">
+   <a class="link" href="https://www.galicia.ar" target="_blank" rel="noopener"><div class="badge">GAL</div><div><b>Banco Galicia</b><span>Online banking: saldos, movimientos y pagos.</span><em>Con usuario y clave Galicia</em></div></a>
+   <details><summary>Cómo se usa</summary><ol>
+    <li>Tocá la tarjeta. Se abre la página del banco.</li>
+    <li>Tocá <b>Ingresar</b> u <b>Online Banking</b>, arriba a la derecha.</li>
+    <li>Poné tu <b>usuario</b> (o DNI) y tu <b>clave</b>.</li>
+    <li>Al terminar, tocá <b>Salir</b>.</li>
+   </ol><p class="note">El banco nunca te pide la clave por teléfono, mail ni WhatsApp. Si alguien te la pide, cortá.</p></details>
+  </div>
+  <div class="card">
+   <a class="link" href="https://www.bancoprovincia.bancainternet.com.ar/spa/" target="_blank" rel="noopener"><div class="badge">BP</div><div><b>Banco Provincia</b><span>Home banking BIP: saldos, movimientos y pagos.</span><em>Con usuario y clave BIP</em></div></a>
+   <details><summary>Cómo se usa</summary><ol>
+    <li>Tocá la tarjeta. Se abre la Banca Internet Provincia (BIP).</li>
+    <li>Elegí <b>BIP Personas</b>.</li>
+    <li>Poné tu <b>usuario</b> y tu <b>clave BIP</b>.</li>
+    <li>Al terminar, tocá <b>Salir</b>.</li>
+   </ol><p class="note">Si olvidaste la clave, se saca una nueva en un cajero del Banco Provincia con la tarjeta de débito.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="g-salud">
+ <h2>Jubilación y salud</h2>
+ <div class="grid">
+  <div class="card">
+   <a class="link" href="https://www.anses.gob.ar" target="_blank" rel="noopener"><div class="badge">ANS</div><div><b>ANSES</b><span>Mi ANSES: fechas de cobro, recibos y trámites.</span><em>Con CUIL y Clave de la Seguridad Social</em></div></a>
+   <details><summary>Cómo se usa</summary><ol>
+    <li>Tocá la tarjeta y buscá <b>Mi ANSES</b>.</li>
+    <li>Poné tu <b>CUIL</b> (sin guiones) y tu <b>Clave de la Seguridad Social</b>.</li>
+    <li>Adentro elegí lo que necesites: <b>fechas de cobro</b>, <b>recibos</b> o <b>historia laboral</b>.</li>
+   </ol><p class="note">Si no te acordás la clave, en Mi ANSES tocá <b>Olvidé mi clave</b> y seguí los pasos.</p></details>
+  </div>
+  <div class="card">
+   <a class="link" href="https://www.pami.org.ar" target="_blank" rel="noopener"><div class="badge">PAMI</div><div><b>PAMI</b><span>Mi PAMI: recetas electrónicas, credencial y turnos.</span><em>Con tu usuario de Mi PAMI</em></div></a>
+   <details><summary>Cómo se usa</summary>
+    <p class="sub">Ver los remedios recetados</p>
+    <ol>
+     <li>Tocá la tarjeta y entrá a <b>Mi PAMI</b> con tu usuario y contraseña.</li>
+     <li>Entrá a <b>Recetas electrónicas</b>. Ahí están las vigentes (duran 30 días).</li>
+     <li>En la farmacia alcanza con el <b>DNI</b> y la <b>credencial</b>: no hace falta imprimir.</li>
+    </ol>
+    <p class="sub">Pasar la receta al celular por WhatsApp</p>
+    <ol>
+     <li>Con la receta abierta en la pantalla, apretá juntas <kbd>Windows</kbd> <kbd>Shift</kbd> <kbd>S</kbd>.</li>
+     <li>La pantalla se oscurece. Con el mouse, marcá un rectángulo sobre la receta. Queda copiada.</li>
+     <li>Abrí <b>WhatsApp</b> en la computadora (está en el menú Inicio).</li>
+     <li>Arriba, en <b>Buscar</b>, escribí tu propio nombre. Abrí el chat que dice <b>(Tú)</b>.</li>
+     <li>Hacé clic donde se escribe, apretá <kbd>Ctrl</kbd> <kbd>V</kbd> y tocá <b>Enviar</b>.</li>
+     <li>En el celular, abrí WhatsApp y entrá al chat con vos mismo: ahí está la foto de la receta.</li>
+    </ol>
+    <p class="note">Si la receta se descargó como archivo, en el paso 5 usá el clip o el <b>+</b> → <b>Documento</b> → carpeta <b>Descargas</b>.</p>
+   </details>
+  </div>
+  <div class="card">
+   <a class="link" href="https://www.casasalud.org.ar" target="_blank" rel="noopener"><div class="badge">CASA</div><div><b>CASA Salud</b><span>La obra social: cartilla, autorizaciones y credencial.</span><em>Con tu clave de Servicios Online</em></div></a>
+   <details><summary>Cómo se usa</summary><ol>
+    <li>Tocá la tarjeta.</li>
+    <li>Buscá el acceso para <b>afiliados</b> o <b>Servicios Online</b> y entrá con tu número de afiliado y clave.</li>
+    <li>Ahí podés ver la <b>cartilla</b> de médicos, pedir <b>autorizaciones</b> y ver tu <b>credencial</b>.</li>
+   </ol><p class="note">Si no tenés clave, se pide a CASA. El teléfono está en la página.</p></details>
+  </div>
+ </div>
+</section>
+
+</div></main>
+</body>
+</html>
